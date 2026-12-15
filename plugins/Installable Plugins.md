@@ -17,8 +17,11 @@ A plugin is a small program, so only install ones from someone you trust. Plugin
 |---|---|---|
 | Course help panel | 1.0.0 | Adds a Help button to the course player. It opens a side panel listing the keys that work in the course and how to turn captions on or off. |
 | Easy-to-read looks | 1.0.0 | Large-print player looks, extra-large caption styles with strong contrast, and an easy-to-read font choice. |
-| 3D model viewer | 1.1.0 | Shows a 3D model (a .glb from Blender, or an .stl) on a screen, with a starting angle and color, and optional turning by dragging or by keys. Needs permission to read your course's files. |
-| Objectives | 1.0.0 | Link each quiz question to the objective it tests, check that every objective is tested, and show learners a chart of how they did on each one. |
+| Flowchart | 1.3.0 | Draw a flowchart on a screen with shapes, notes and arrows that stay attached. The chart follows the course colors, and screen readers get it as a step-by-step list. |
+| 3D model viewer | 1.2.0 | Shows a 3D model (a .glb from Blender, or an .stl) on a screen, with a starting angle and color, and optional turning by dragging or by keys. Needs permission to read your course's files. |
+| Background music | 1.0.0 | Plays your own music behind the course: a list of tracks that loops and fades from one to the next, gets quieter while a screen's audio or video plays, and can be turned off on any screen. Learners get a music on/off button. Needs permission to read your course's files. |
+| Pixabay images | 1.0.1 | Search free photos, illustrations and vector pictures on Pixabay from the Assets tab and bring one into the course. Each author uses their own free Pixabay key, kept on this computer only. Needs permission to use the internet. |
+| Sample brand pack | 1.0.0 | A company look in one pack: a ready-made master with the company colors, two font choices, and two starting screens. It is a sample (the made-up company Northwind Learning) to copy and change for your own brand. |
 | Scoring modes | 1.0.0 | Two more ways to score a quiz: full credit only for a right answer on the first try, and partial credit for a partly right multiple-answer question. |
 
 ## Sharing a course that uses plugins
