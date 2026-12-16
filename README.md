@@ -1,4 +1,4 @@
-# ExperienceForge (tester preview)
+# ExperienceForge (public beta)
 
 **[Read the user guide online](https://jasonlearningpro.github.io/ExperienceForge/)** | **[Download](https://github.com/jasonlearningpro/ExperienceForge/releases/latest)**
 
@@ -31,8 +31,8 @@ The **[ExperienceForge plugin builder skill](skills/experienceforge-plugin-build
 ## Before you install
 
 * Windows 10 or 11, 64-bit.
-* Windows will warn you. This test version isn't signed, so Windows shows "Windows protected your PC." Click More info, then Run anyway.
-* Each test version works for a set time from its build date: 90 days from version 0.9.0, and 60 days for earlier versions. The release notes show the last day. Your course files keep working in the newer version.
+* Windows will warn you. This beta version isn't signed, so Windows shows "Windows protected your PC." Click More info, then Run anyway.
+* Each beta version works for a set time from its build date: 90 days from version 0.9.0, and 60 days for earlier versions. The release notes show the last day. Your course files keep working in the newer version.
 
 ## Getting started
 
